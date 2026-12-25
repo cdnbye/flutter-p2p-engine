@@ -1,7 +1,7 @@
 
 import 'flutter_p2p_engine_platform_interface.dart';
 
-const String version = "1.3.0";
+const String version = "1.4.0";
 
 class FlutterP2pEngine {
   static FlutterP2pEnginePlatform get _platform => FlutterP2pEnginePlatform.instance;
@@ -93,11 +93,9 @@ class P2pConfig {
   final bool downloadOnly;
   final Map<String, String>? httpHeadersForHls;
   final Map<String, String>? httpHeadersForDash;
-  final bool isSetTopBox;
   final bool sharePlaylist;
   final bool logPersistent;
   final bool? fastStartup;
-  final bool? geoIpPreflight;
   final bool? useStrictHlsSegmentId;
   final List<String>? dashMediaFiles;
   final double? playlistTimeOffset;
@@ -123,7 +121,6 @@ class P2pConfig {
     this.downloadOnly = false,
     this.httpHeadersForHls,
     this.httpHeadersForDash,
-    this.isSetTopBox = false,
     this.logEnabled = false,
     this.logPersistent = false,
     this.sharePlaylist = false,
@@ -132,7 +129,6 @@ class P2pConfig {
     this.playlistTimeOffset,
     this.maxMediaFilesInPlaylist,
     this.fastStartup,
-    this.geoIpPreflight,
     this.useStrictHlsSegmentId,
   });
 
@@ -158,7 +154,6 @@ class P2pConfig {
     'downloadOnly': downloadOnly,
     'httpHeadersForHls': httpHeadersForHls ?? {},
     'httpHeadersForDash': httpHeadersForDash ?? {},
-    'isSetTopBox': isSetTopBox,
     'sharePlaylist': sharePlaylist,
     'logPersistent': logPersistent,
     'dashMediaFiles': dashMediaFiles,
@@ -166,7 +161,6 @@ class P2pConfig {
     'playlistTimeOffset': playlistTimeOffset,
     'maxMediaFilesInPlaylist': maxMediaFilesInPlaylist,
     'fastStartup': fastStartup,
-    'geoIpPreflight': geoIpPreflight,
     'useStrictHlsSegmentId': useStrictHlsSegmentId,
   };
 }

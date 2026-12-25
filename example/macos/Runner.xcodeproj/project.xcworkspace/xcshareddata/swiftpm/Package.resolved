@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "swarmcloudkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swarm-cloud/SwarmCloudKit.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "0a1282670ab4463b550372e9b08d145376bbdee5"
+      }
+    }
+  ],
+  "version" : 2
+}

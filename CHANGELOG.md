@@ -53,3 +53,6 @@
 ## 1.3.0
 * Update android sdk to v3.12.1.
 * Update AGP.
+
+## 1.4.0
+* Migrated iOS and macOS dependencies from CocoaPods to Swift Package Manager (SPM).

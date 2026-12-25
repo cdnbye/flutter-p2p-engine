@@ -149,9 +149,6 @@ public class FlutterP2pEnginePlugin: NSObject, FlutterPlugin {
         if let fastStartup = configMap["fastStartup"] as? Bool {
             config.fastStartup = fastStartup
         }
-        if let geoIpPreflight = configMap["geoIpPreflight"] as? Bool {
-            config.geoIpPreflight = geoIpPreflight
-        }
         if let useStrictHlsSegmentId = configMap["useStrictHlsSegmentId"] as? Bool {
             config.useStrictHlsSegmentId = useStrictHlsSegmentId
         }

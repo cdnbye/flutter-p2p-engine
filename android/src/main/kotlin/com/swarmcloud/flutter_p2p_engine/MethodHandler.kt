@@ -103,10 +103,6 @@ class MethodHandler : MethodChannel.MethodCallHandler {
                 builder = builder.p2pEnabled(it as Boolean)
             }
 
-            configMap["isSetTopBox"]?.let {
-                builder = builder.isSetTopBox(it as Boolean)
-            }
-
             configMap["wifiOnly"]?.let {
                 builder = builder.wifiOnly(it as Boolean)
             }
@@ -201,10 +197,6 @@ class MethodHandler : MethodChannel.MethodCallHandler {
 
             configMap["fastStartup"]?.let {
                 builder = builder.fastStartup(it as Boolean)
-            }
-
-            configMap["geoIpPreflight"]?.let {
-                builder = builder.geoIpPreflight(it as Boolean)
             }
 
             configMap["useStrictHlsSegmentId"]?.let {

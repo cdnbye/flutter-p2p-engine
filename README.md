@@ -1,6 +1,6 @@
 **English | [简体中文](Readme_zh.md)**
 
-<h1 align="center"><a href="" target="_blank" rel="noopener noreferrer"><img width="250" src="https://www.cdnbye.com/img/logo.png" alt="logo"></a></h1>
+<h1 align="center"><a href="" target="_blank" rel="noopener noreferrer"><img width="250" src="https://www.swarmcloud.net/img/logo.png" alt="logo"></a></h1>
 <h4 align="center">Live/VOD P2P Engine for Flutter</h4>
 <p align="center">
 <a href="https://pub.dartlang.org/packages/flutter_p2p_engine"><img src="https://img.shields.io/pub/v/flutter_p2p_engine.svg" alt="pub"></a>
@@ -91,13 +91,13 @@ The Dart API is unchanged. Call `FlutterP2pEngine.init()` once, check
 `await FlutterP2pEngine.getSDKVersion()`, then pass the result of
 `await FlutterP2pEngine.parseStreamURL(url)` to your player, falling back to
 the original URL if the result is null. See the [example app](example/lib/main.dart)
-for playback and transfer statistics, or read the [integration guide](https://www.swarmcloud.net/flutter).
+for playback and transfer statistics, or read the [integration guide](https://www.swarmcloud.net/flutter?utm_source=github).
 
 ## Request Token
-See [here](https://www.swarmcloud.net/guides/getting-started#for-mobile-app-integration)
+See [here](https://www.swarmcloud.net/guides/getting-started#for-mobile-app-integration?utm_source=github)
 
 ## Dashboard
-Register your AppId at [dashboard](https://dash.swarmcloud.net), where you can view p2p-related information.
+Register your AppId at [dashboard](https://dash.swarmcloud.net?source=github), where you can view p2p-related information.
 
 ## Issue & Feature Request
 - If you found a bug, open an issue.
@@ -110,7 +110,7 @@ Register your AppId at [dashboard](https://dash.swarmcloud.net), where you can v
 - [react-native-swarmcloud](https://github.com/swarm-cloud/react-native-swarmcloud) -  Official React Native bindings for SwarmCloud's P2P SDKs.
 
 ## FAQ
-We have collected some [frequently asked questions](https://www.swarmcloud.net/faq). Before reporting an issue, please search if the FAQ has the answer to your problem.
+We have collected some [frequently asked questions](https://www.swarmcloud.net/faq?utm_source=github). Before reporting an issue, please search if the FAQ has the answer to your problem.
 
 ## Contact Us
 Email：service@cdnbye.com
